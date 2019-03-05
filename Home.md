@@ -43,4 +43,5 @@ tcp_table:add( 34500, my_proto )
 
 ## See also
 
-[examples]
+* [Examples](https://github.com/Sergey-Zorin/CommonParser/wiki/Examples)
+* [Detailed discription](https://github.com/Sergey-Zorin/CommonParser/wiki/Examples)
